@@ -1,0 +1,2 @@
+# ojs-stuff
+ojs = JDITI
